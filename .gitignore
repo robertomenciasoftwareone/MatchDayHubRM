@@ -1,0 +1,56 @@
+# Binaries
+bin/
+obj/
+*.dll
+*.exe
+*.so
+*.dylib
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test Results
+TestResults/
+*.trx
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# IDE
+.idea/
+.DS_Store
+
+# Temp files
+*.tmp
+*.temp
+test-output.txt
+
+# Local environment
+.env
+.env.local
+
+# Node modules (if using frontend)
+node_modules/
+
+# Logs
+*.log

@@ -1,0 +1,10 @@
+/* Custom Swagger UI Theme */
+.swagger-ui .topbar {
+    background-color: #1e3a8a;
+}
+
+.swagger-ui .topbar::after {
+    content: "MatchDayHub API";
+    color: white;
+    font-weight: bold;
+}
